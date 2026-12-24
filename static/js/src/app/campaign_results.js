@@ -165,7 +165,7 @@ function deleteCampaign() {
 function completeCampaign() {
     Swal.fire({
         title: "Are you sure?",
-        text: "Gophish will stop processing events for this campaign",
+        text: "Delta Phishing Simulator will stop processing events for this campaign",
         type: "warning",
         animation: false,
         showCancelButton: true,
@@ -726,7 +726,7 @@ function load() {
         .success(function (c) {
             campaign = c
             if (campaign) {
-                $("title").text(c.name + " - Gophish")
+                $("title").text(c.name + " - Delta Phishing Simulator")
                 $("#loading").hide()
                 $("#campaignResults").show()
                 // Set the title

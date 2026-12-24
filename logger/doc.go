@@ -1,5 +1,5 @@
 /*
-gophish - Open-Source Phishing Framework
+Delta Phishing Simulator - Open-Source Phishing Simulation Toolkit
 
 The MIT License (MIT)
 
